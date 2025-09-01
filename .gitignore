@@ -28,4 +28,15 @@ Thumbs.db
 
 # Database
 *.db
-*.sqlite3 
+*.sqlite3
+
+# Security and encryption
+*.key
+*.pem
+*.p12
+encryption_keys/
+secrets/
+
+# Migration and backup files
+migration_backup_*
+*.backup 
